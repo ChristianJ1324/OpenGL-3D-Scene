@@ -6,6 +6,7 @@
 *.lo
 *.o
 *.obj
+!Assets/**/*.obj
 
 # Precompiled Headers
 *.gch
@@ -30,3 +31,50 @@
 *.exe
 *.out
 *.app
+
+# Visual Studio & MSBuild
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.opendb
+*.opendb
+*.sdf
+ipch/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]uild/
+[Ii]ntermediate/
+*.log
+*.tlog/
+*.lastbuildstate
+*.pdb
+*.idb
+*.ilk
+*.iobj
+*.ipdb
+*.recipe
+*.exe.recipe
+*.sbr
+*.bsc
+*.exp
+*.aps
+*.ncb
+*.pgc
+*.pgd
+*.rsp
+
+# Third-party includes & vendor libraries
+GLEW/
+GLFW/
+GLM/
+STB/
+TinyObjLoader/
+
+# OS files
+.DS_Store
+Thumbs.db

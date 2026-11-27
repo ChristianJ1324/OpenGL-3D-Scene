@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{A3899341-8E83-4195-8A9E-A3CBA85ECDA4}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{87B9B231-E3DB-4E33-A896-556F0018B0AA}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++</Extensions>
+    </Filter>
+    <Filter Include="Shader Files">
+      <UniqueIdentifier>{4BA63284-A751-4A8C-A6C9-23F9406374C8}</UniqueIdentifier>
+      <Extensions>vert;frag;glsl</Extensions>
+    </Filter>
+    <Filter Include="Texture Files">
+      <UniqueIdentifier>{9C31A7A6-55DF-4198-9C21-655F5DC8C8FA}</UniqueIdentifier>
+      <Extensions>png;jpg;jpeg</Extensions>
+    </Filter>
+    <Filter Include="Dependencies">
+      <UniqueIdentifier>{96E26B15-A973-4CC7-A501-7CAFF7FC68C4}</UniqueIdentifier>
+      <Extensions>h</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\TinyObjLoader\tiny_obj_loader.h">
+      <Filter>Dependencies</Filter>
+    </ClInclude>
+    <ClInclude Include="Header Files\Application.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Header Files\Model.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Header Files\Material.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Header Files\ModelObject.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Header Files\Skybox.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Header Files\Camera.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Header Files\LightManager.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Header Files\ShaderLoader.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Header Files\SpriteAnimation.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Header Files\TexturedQuad.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Header Files\TextureLoader.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Source Files\Application.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Source Files\Model.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Source Files\Material.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Source Files\ModelObject.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Source Files\TinyObjLoader.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Source Files\Skybox.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Source Files\Camera.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Source Files\LightManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Source Files\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Source Files\ShaderLoader.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Source Files\SpriteAnimation.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Source Files\TexturedQuad.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Source Files\TextureLoader.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\Shaders\Skybox.vert">
+      <Filter>Shader Files</Filter>
+    </None>
+    <None Include="..\Shaders\Skybox.frag">
+      <Filter>Shader Files</Filter>
+    </None>
+    <None Include="..\Shaders\ModelReflection.frag">
+      <Filter>Shader Files</Filter>
+    </None>
+    <None Include="..\Shaders\ModelReflectionMap.frag">
+      <Filter>Shader Files</Filter>
+    </None>
+    <None Include="..\Shaders\Model.vert">
+      <Filter>Shader Files</Filter>
+    </None>
+    <None Include="..\Shaders\ModelInstanced.vert">
+      <Filter>Shader Files</Filter>
+    </None>
+    <None Include="..\Shaders\BlinnPhong.frag">
+      <Filter>Shader Files</Filter>
+    </None>
+    <None Include="..\Shaders\LightMarker.frag">
+      <Filter>Shader Files</Filter>
+    </None>
+    <None Include="..\Shaders\ModelTextured.frag">
+      <Filter>Shader Files</Filter>
+    </None>
+    <None Include="..\Shaders\TexturedQuad.frag">
+      <Filter>Shader Files</Filter>
+    </None>
+    <None Include="..\Shaders\TexturedQuad.vert">
+      <Filter>Shader Files</Filter>
+    </None>
+    <None Include="..\Textures\Sprite_2.png">
+      <Filter>Texture Files</Filter>
+    </None>
+    <None Include="..\Textures\SpriteSheet.png">
+      <Filter>Texture Files</Filter>
+    </None>
+    <None Include="..\Textures\Sprite_1.png">
+      <Filter>Texture Files</Filter>
+    </None>
+    <None Include="..\..\Release Build - Christian Jamieson\ReadMe.txt" />
+  </ItemGroup>
+</Project>
